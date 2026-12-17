@@ -15,4 +15,8 @@
    - Windows: `%APPDATA%\eidos\profiles\<Profile>\mods\alldex.bw`
 3. Load your own clean Pokémon Black ROM in Eidos and enable **Project Holon: BetterBWRedux**.
 
+## Credits / Créditos
+- **Mod & Rebalance:** [An1Enrique](https://github.com/An1Enrique)
+- **Eidos & Kenon Engine / Framework:** [Project Holon](https://github.com/Project-Holon)
+
 *(No copyrighted ROM files are distributed in this repository.)*
