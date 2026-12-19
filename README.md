@@ -1,6 +1,12 @@
-# Project Holon: BetterBWRedux — v1.0 Early Access
+# Project Holon: BetterBWRedux — v1.0.1 Early Access
 
 **Gen 1–9 AllDex + Drayano-style Rebalance Mod** for **Pokémon Black (`Eidos 0.2.9+`)**
+
+## What's New in v1.0.1-ea
+- **Fixed Pokédex registration crash** when catching any Gen 6–9 Pokémon (both USA & EUR ROMs): compressed all 516 added Pokédex mini-icons (`a/1/6/7`) to LZ10 and wrapped all 1,504 Pokédex flavor entries (`235`/`236` EN+ES) to ≤3×35 chars.
+- **Polished 506 Gen 6–9 animated sprites**: eliminated floating cross-node fragments (e.g. Rookidee) and widened UV inset for cleaner rendering in both Classic and Remaster modes.
+- **National Dex auto-unlock**: reliably enables National Dex on any save after taking 1 step.
+- **Clean startup**: removed 5 unsupported entries from `ability_handlers.txt` (0 warnings).
 
 ## Features / Características
 - **Complete AllDex (1,025 Pokémon + 140 Regional Forms)** — 100% catchable in-game without hacks, with 1:1 animated Gen 6–9 sprites and full **Fairy Type** integration.
